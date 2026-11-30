@@ -139,3 +139,19 @@ Build with purpose. Test with evidence. Deliver with integrity.
 ---
 
 Copyright © 2026 Hardy Web Studio.
+
+
+---
+
+## Project Documentation
+
+Explore the technical documentation of our featured projects.
+
+| Project | Documentation |
+| --- | --- |
+| Export Buyer Finder | [View Project](projects/export-buyer-finder.md) |
+| JustType | [View Project](projects/justtype.md) |
+| HWS Dev Lab | [View Project](projects/hws-dev-lab.md) |
+| HWS Digital Products | [View Project](projects/hws-digital-products.md) |
+
+Each project documents its objectives, technology stack, development milestones, and current implementation status.
