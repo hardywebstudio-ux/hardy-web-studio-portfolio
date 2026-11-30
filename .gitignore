@@ -1,0 +1,42 @@
+
+# HWS - Sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+credentials.json
+secrets/
+wp-config.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+.next/
+dist/
+build/
+out/
+
+# Database and backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+backups/
+
+# Logs
+*.log
+logs/
+
+# Local development
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
